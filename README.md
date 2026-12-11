@@ -75,6 +75,7 @@ Diplomados en Programación Básica en Java, Fundamentos de Programación Python
 | Fundamentos en Analítica de Datos | DS4A Colombia | 90 |
 | Desarrollo Web niveles 1, 2 y 3 | Catin | 80 |
 | Mantenimiento preventivo y predictivo de equipos de cómputo | SENA | 80 |
+| Certificado de soporte de TI de Google | Google · Coursera | — |
 
 ## Stack
 
