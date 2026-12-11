@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="mailto:samirjulio28@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/samir-julio-05023425b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/samir-antonio-julio-garcia-05023425b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://samir19-dev.github.io/Curriculum/"><img src="https://img.shields.io/badge/CV_web-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="CV"></a>
 </p>
 
@@ -89,7 +89,7 @@ Diplomados en Programación Básica en Java, Fundamentos de Programación Python
 ## Contacto
 
 - **Correo:** [samirjulio28@gmail.com](mailto:samirjulio28@gmail.com)
-- **LinkedIn:** [linkedin.com/in/samir-julio-05023425b](https://www.linkedin.com/in/samir-julio-05023425b/)
+- **LinkedIn:** [linkedin.com/in/samir-antonio-julio-garcia-05023425b](https://www.linkedin.com/in/samir-antonio-julio-garcia-05023425b/)
 - **CV web:** [samir19-dev.github.io/Curriculum](https://samir19-dev.github.io/Curriculum/)
 
 <p align="center"><i>Abierto a prácticas, primer empleo y proyectos freelance de desarrollo web.</i></p>
